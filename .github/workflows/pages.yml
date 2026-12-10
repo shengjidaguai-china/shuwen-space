@@ -22,7 +22,7 @@ jobs:
       - name: Assemble site and verify full-length videos
         run: |
           mkdir -p _site
-          cp -R .nojekyll index.html resume.html LICENSE.txt assets data media _site/
+          cp -R .nojekyll index.html resume.html resume.pdf LICENSE.txt assets data media _site/
           for video in media-parts/*.mp4; do
             cat "$video"/*.part > "_site/media/${video##*/}"
           done
